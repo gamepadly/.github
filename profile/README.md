@@ -1,11 +1,12 @@
 # Gamepadly
 
-Open-source controller and haptics tools for the web, and the stack behind [gamepadly.com](https://gamepadly.com).
+Open-source controller and haptics tools for the web and Windows, and the stack behind [gamepadly.com](https://gamepadly.com).
 
 ## Projects (MIT)
 
 - **[gamepadly-sdk](https://github.com/gamepadly/gamepadly-sdk)** ([npm](https://www.npmjs.com/package/@gamepadly/sdk) · [Docs](https://gamepadly.com/sdk)) — Zero-dependency TypeScript SDK for cross-brand controller input, PS5 adaptive triggers, Switch Pro HD Rumble, Xbox impulse triggers, and haptics in web games. Built for developers and AI coding agents.
-- **[gamepadly-link](https://github.com/gamepadly/gamepadly-link)** ([Releases](https://github.com/gamepadly/gamepadly-link/releases/latest)) — Optional ~164 KB Windows tray companion (user-mode WASAPI) for DualSense 4-channel audio: controller speaker plus left/right voice-coil haptics. Open protocol, forkable.
+- **[gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** ([Overview](https://gamepadly.com/desktop) · [Releases](https://github.com/gamepadly/gamepadly-desktop/releases/latest)) — Windows tray companion for PC controllers, starting with wireless Bluetooth LE and USB-C Switch 2 Pro support (6-axis gyro, dual-band HD Rumble) for Steam, emulators, and web testers. Preserves console pairing.
+- **[gamepadly-link](https://github.com/gamepadly/gamepadly-link)** ([Overview](https://gamepadly.com/link) · [Releases](https://github.com/gamepadly/gamepadly-link/releases/latest)) — Optional ~164 KB Windows tray companion (user-mode WASAPI) for DualSense 4-channel audio: controller speaker plus left/right voice-coil haptics. Open protocol, forkable.
 
 ## Try it in your browser
 
@@ -15,6 +16,6 @@ Open-source controller and haptics tools for the web, and the stack behind [game
 
 ## Principles
 
-- Never writes controller firmware or NVRAM. Hardware reads are read-only; writes are volatile runtime output reports.
-- Resets triggers and motors when a page closes.
-- Never contacts localhost on page load. Companion connections only start from a user click.
+- Never writes controller firmware, NVRAM, or pairing tables. Hardware reads are read-only; writes are volatile runtime output reports.
+- Resets triggers and rumble motors on disconnect, app exit, or page close.
+- Loopback-only local companions. Web pages never contact localhost on page load — connections only start from a user click.
