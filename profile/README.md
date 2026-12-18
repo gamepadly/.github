@@ -17,7 +17,6 @@
 | Repository | What it does | Links |
 | :--- | :--- | :--- |
 | **[gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** | Free Windows 10/11 app for Switch 2 Pro, Switch Pro, and Joy-Con 2 (L + R) over native Bluetooth or USB-C: Xbox 360 (XInput) and Switch Pro hot-swap for Steam, non-Steam PC games, and emulators, plus Joy-Con 2 wireless optical mouse, 6-axis motion, HD Rumble, and anti-cheat auto-release. | [Overview](https://gamepadly.com/desktop) · [Latest Release](https://github.com/gamepadly/gamepadly-desktop/releases/latest) |
-| **[gamepadly-link](https://github.com/gamepadly/gamepadly-link)** | Optional (`< 200 KB`) pure user-mode WASAPI Windows tray tool for PS5 DualSense and DualSense Edge USB speaker audio and 4-channel voice-coil haptics. | [Overview](https://gamepadly.com/link) · [Latest Release](https://github.com/gamepadly/gamepadly-link/releases/latest) |
 | **[gamepadly-sdk](https://github.com/gamepadly/gamepadly-sdk)** | Zero-dependency TypeScript SDK powering gamepadly.com: Gamepad API and WebHID input, stick drift and circularity diagnostics, PS5 adaptive triggers, Xbox impulse triggers, Switch Pro HD Rumble, and mobile handheld controls. | [Docs](https://gamepadly.com/sdk) · [npm](https://www.npmjs.com/package/@gamepadly/sdk) · [llms.txt](https://gamepadly.com/sdk/llms.txt) |
 
 ## Try in your browser
